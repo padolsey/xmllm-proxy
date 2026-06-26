@@ -1,0 +1,15 @@
+{
+  "name": "xmllm-proxy-railway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public xmllm proxy for the xmllm demos (Railway). Rate limits come from GLOBAL_* env vars.",
+  "dependencies": {
+    "xmllm": "0.3.9"
+  },
+  "scripts": {
+    "start": "xmllm-proxy --corsOrigins=*"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
